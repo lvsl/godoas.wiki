@@ -29,7 +29,12 @@ Some key points:
 * Stored in extended attrs of filesystem
 * Rules of behavior after fork/exec are different
 
-## MVP
+### Seccomp
+
+Michael Kerrisk's [article](http://man7.org/conf/meetup/seccomp--jambit-Kerrisk-2019-05-08.pdf) is a good start.
+
+
+## MVP Plan
 * Golang 1.13 and Linux 5.2. Not cross platform.
 * Use `CAP_SETUID` instead of set uid bit. Would this work re. fork/exec?
 * Port tests from OpenBSD doas

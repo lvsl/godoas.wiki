@@ -27,3 +27,12 @@ Some key points:
 * Beware of `CAP_SYS_ADMIN`
 * Capabilities are per-thread
 * Stored in extended attrs of filesystem
+* Rules of behavior after fork/exec are different
+
+## MVP
+* Golang 1.13 and Linux 5.2. Not cross platform.
+* Use `CAP_SETUID` instead of set uid bit. Would this work re. fork/exec?
+* Port tests from OpenBSD doas
+* Think about cgroups/ttys/limits after fork/exec
+* OpenBSD does uses pledge/unveil. In linux it's seccomp and what for unveil (look at Chrome's [minijail](https://android.googlesource.com/platform/external/minijail/))?
+* Must be static binary so can't set LD_PRELOAD_PATH, etc.

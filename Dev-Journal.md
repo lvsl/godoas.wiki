@@ -36,3 +36,4 @@ Some key points:
 * Think about cgroups/ttys/limits after fork/exec
 * OpenBSD does uses pledge/unveil. In linux it's seccomp and what for unveil (look at Chrome's [minijail](https://android.googlesource.com/platform/external/minijail/))?
 * Must be static binary so can't set LD_PRELOAD_PATH, etc.
+* The setuid issue for Go was investigated in https://github.com/golang/go/issues/1435

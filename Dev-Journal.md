@@ -7,7 +7,7 @@ Setuid programs have a long history and generally considered badly designed.
 
 Couple of articles referenced on wikipedia that go into some details of the issue, a bit outdated:
 * [Setuid Demystified](http://www.cs.berkeley.edu/~daw/papers/setuid-usenix02.pdf)
-* [Revising Setuid Demystified](http://www.cs.berkeley.edu/~daw/papers/setuid-usenix02.pdf)
+* [Revising Setuid Demystified](http://www.eecs.berkeley.edu/~daw/papers/setuid-login08b.pdf)
 
 Main points are:
 * (uid, euid, suid) - three identities available for manipulation

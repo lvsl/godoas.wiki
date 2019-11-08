@@ -15,5 +15,15 @@ Main points are:
 * Aux groups inherited work differently
 * `setuid` is not cross platform, use [setresuid(2)](http://man7.org/linux/man-pages/man2/setresuid.2.html)
 * On Linux (uid, euid, suid) are per-thread
+* Linux has [fsuid](http://man7.org/linux/man-pages/man2/setfsuid.2.html), badly designed feature
 * GCC implementation of `setuid` is [crazy](https://github.com/bminor/glibc/blob/master/nptl/allocatestack.c#L1050)
 * Musl implementation is [better](https://github.com/bminor/musl/blob/master/src/unistd/setxid.c#L12)
+
+### Linux Capabilities
+
+Michael Kerrisk's [presentation](http://man7.org/conf/osseu2019/Linux-capabilities-model-OSS.eu-2019--Kerrisk.pdf) is a good start.
+
+Some key points:
+* Beware of `CAP_SYS_ADMIN`
+* Capabilities are per-thread
+* Stored in extended attrs of filesystem
